@@ -1,0 +1,16 @@
+insightface
+onnxruntime
+opencv-python
+numpy
+pyvirtualcam
+Pillow
+gfpgan
+facexlib
+PySide6
+PyYAML
+psutil
+loguru
+scipy
+imagehash
+fastapi
+uvicorn
